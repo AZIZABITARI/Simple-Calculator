@@ -6,8 +6,12 @@
 }
 
 body {
-    background-color: #f2efe9;
-
+    /* background-color: #f2efe9; */
+    background-image: url("Image/K.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
     display: grid;
     justify-content: center;
     align-items: center;
@@ -19,7 +23,7 @@ body {
     background-color: #9cc6e0;
     padding: 20px;
     border-radius: 15px;
-    box-shadow: 0 5px 15px #e4002a33;
+    box-shadow: 15px 20px 20px #14213D;
     width: 300px;
 }
 
@@ -50,6 +54,9 @@ button {
     cursor: pointer;
     background-color: #ffffff;
     transition: 0.2s;
+}
+button:active{
+    transform: scale(0.95);
 }
 
 button:hover {
