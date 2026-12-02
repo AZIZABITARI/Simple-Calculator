@@ -7,7 +7,7 @@
 
 body {
     /* background-color: #f2efe9; */
-    background-image: url("Image/K.jpg");
+     background-image: url(Image/B.jpg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -23,7 +23,7 @@ body {
     background-color: #9cc6e0;
     padding: 20px;
     border-radius: 15px;
-    box-shadow: 15px 20px 20px #14213D;
+    box-shadow: 15px 15px 20px #5d021255;
     width: 300px;
 }
 
@@ -60,7 +60,7 @@ button:active{
 }
 
 button:hover {
-    background-color: #e4002a4b;
+    background-color: #3d9804;
 }
 
 .blue {
